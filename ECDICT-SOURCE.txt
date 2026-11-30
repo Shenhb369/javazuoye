@@ -1,0 +1,11 @@
+ECDICT 常用词节选
+
+本项目从固定版本的 ECDICT 词表选入 128 个常用词。
+英文词形取自 word 列，中文释义取自 translation 列。
+每条保留最多三项简短原有释义，省略词性标记和专业领域附注，分隔符统一为中文分号。
+同目录的 ECDICT-LICENSE.txt 保留上游的 MIT 许可原文。
+
+上游项目 https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a
+词库文件 https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv
+许可文件 https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE
+上游词库 SHA-256 d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc
